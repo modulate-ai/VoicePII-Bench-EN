@@ -18,6 +18,12 @@
   </p>
 
   <p>
+    <b>Raquel B. Harrison, Rachel Manzelli</b><br/>
+    NeurIPS 2026 Workshop: Privacy in the Era of Large Opaque Models
+    (Theoretical, Legal and Practical Perspectives)
+  </p>
+
+  <p>
     <a href="#whats-included"><b>What's included</b></a> ·
     <a href="#how-it-works"><b>How it works</b></a> ·
     <a href="#setup"><b>Setup</b></a> ·
@@ -28,10 +34,6 @@
   </p>
 </div>
 
-> **Anonymous review copy.** This repository has been anonymized for double-blind
-> review. The full dataset (audio + ground-truth labels), a persistent citation,
-> and any author-identifying information will be added upon acceptance.
-
 ## Overview
 
 Voice agents, call-center analytics and meeting tools all run PII/PHI detection on
@@ -41,7 +43,7 @@ to a known character span.
 
 | | |
 | --- | --- |
-| **545** clips | 21-35 words, about 8-14 seconds each |
+| **545** clips | 21-35 words, about 5-18 seconds each (mean 9.6s) |
 | **109** entity classes | across 10 categories |
 | **3** detectors | GLiNER, OpenPipe, Piiranha |
 | **2** ASR systems | Cohere Transcribe (3.55% WER), Parakeet TDT (10.3% WER, capped) |
@@ -149,7 +151,7 @@ pip install accelerate
 
 # Cohere Transcribe is a gated model -- accept its license on the model
 # page, then authenticate:
-huggingface-cli login
+hf auth login
 ```
 
 Each new terminal session requires re-running `source venv/bin/activate`
@@ -225,8 +227,8 @@ alignment failures in each script's console output.
 
 ## Dataset
 
-545 short synthetic spoken utterances (21-35 words, ~8-14 seconds each),
-each containing exactly one PII/PHI value from a taxonomy of 109 entity
+545 short synthetic spoken utterances (21-35 words, ~5-18 seconds each,
+mean 9.6s), each containing exactly one PII/PHI value from a taxonomy of 109 entity
 classes across 10 categories. Script text was LLM-generated and
 subsequently reviewed and corrected by human annotators; audio is
 synthesized via text-to-speech across a 12-voice pool stratified across 5
@@ -292,5 +294,12 @@ use.
 
 ## Citation
 
-A citation will be provided here upon acceptance.
+```bibtex
+@inproceedings{harrison2026beyondcleantext,
+  title     = {Beyond Clean Text: A Benchmark for {PII}/{PHI} Detection Robustness to {ASR} Transcription Error},
+  author    = {Harrison, Raquel B. and Manzelli, Rachel},
+  booktitle = {NeurIPS 2026 Workshop on Privacy in the Era of Large Opaque Models: Theoretical, Legal and Practical Perspectives},
+  year      = {2026}
+}
+```
 
