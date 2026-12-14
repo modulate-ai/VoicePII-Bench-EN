@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use VoicePII-Bench-EN, please cite the paper below."
+title: "VoicePII-Bench-EN"
+abstract: "A synthetic spoken-PII benchmark and reproducible harness that measures how ASR errors propagate into three open-source PII/PHI detectors, from oracle text to noisy transcripts. 545 clips, 109 entity classes."
+type: dataset
+authors:
+  - family-names: Harrison
+    given-names: Raquel B.
+  - family-names: Manzelli
+    given-names: Rachel
+repository-code: "https://github.com/modulate-ai/VoicePII-Bench-EN"
+license: MIT
+keywords:
+  - PII detection
+  - PHI detection
+  - speech recognition
+  - ASR
+  - benchmark
+  - dataset
+  - de-identification
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Clean Text: A Benchmark for PII/PHI Detection Robustness to ASR Transcription Error"
+  authors:
+    - family-names: Harrison
+      given-names: Raquel B.
+    - family-names: Manzelli
+      given-names: Rachel
+  collection-title: "NeurIPS 2026 Workshop on Privacy in the Era of Large Opaque Models: Theoretical, Legal and Practical Perspectives"
+  year: 2026
