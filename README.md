@@ -24,6 +24,11 @@
   </p>
 
   <p>
+    Published by <a href="https://www.modulate.ai">Modulate</a>, the team behind
+    <a href="https://docs.modulate.ai/get-started/pii">Velma PII/PHI redaction</a>.
+  </p>
+
+  <p>
     <a href="#whats-included"><b>What's included</b></a> ·
     <a href="#how-it-works"><b>How it works</b></a> ·
     <a href="#setup"><b>Setup</b></a> ·
@@ -276,6 +281,11 @@ publish only clip IDs, not the reference recordings or any speaker identifiers.
 neural watermark in every output, so the 271 Chatterbox clips carry it. We did
 not test whether it affects ASR or detector behavior.
 
+## Related
+
+- [Velma PII/PHI Redaction](https://docs.modulate.ai/get-started/pii): Modulate's API that removes PII and PHI from audio and transcripts, batch and streaming.
+- [speech-to-text-benchmark](https://github.com/modulate-ai/speech-to-text-benchmark): Modulate's reproducible WER, latency and cost comparison of speech-to-text engines.
+
 ## License
 
 - **Code** (all `.py` files in this repository): MIT License.
@@ -293,6 +303,8 @@ independently reviewing and complying with each model's own terms before
 use.
 
 ## Citation
+
+GitHub's "Cite this repository" button reads [`CITATION.cff`](CITATION.cff). The BibTeX entry:
 
 ```bibtex
 @inproceedings{harrison2026beyondcleantext,
